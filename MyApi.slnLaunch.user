@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "MyApi\\MyApi.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "WebApplicationDemo\\WebApplicationDemo.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]
